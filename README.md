@@ -1,11 +1,11 @@
-Meow es una máquina Linux de nivel principiante de HackTheBox. A continuación propongo una solución paso a paso para conseguir todas las flags.
+Meow es una máquina Linux de nivel principiante de HackTheBox. A continuación propongo una solución paso a paso para conseguir todas las flags.  
 
-**Preparación**
-Antes de nada, tenemos que conectarnos a la red de máquinas de HTB con openvpn. 
-sudo openvpn –config archivo.ovpn.
+**Preparación**  
+Antes de nada, tenemos que conectarnos a la red de máquinas de HTB con openvpn.  
+sudo openvpn –config archivo.ovpn.  
 
-Para comprobar que efectivamente estamos en la red, hacemos ping a la máquina.
-ping -c 1 <IP de la máquina>
+Para comprobar que efectivamente estamos en la red, hacemos ping a la máquina.  
+ping -c 1 <IP de la máquina>  
 y vemos si nos devuelve el ICMP Response.
 
 ## Resolución
