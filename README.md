@@ -33,8 +33,7 @@ Hacemos un ls en el directorio /root y encontramos la flag.
 
 <img width="358" height="159" alt="image" src="https://github.com/user-attachments/assets/58895b31-8a23-47a7-90e5-1898d8d6ec8f" />
 
-
-
-_Comandos utilizados: nmap, telnet, ping, batcat, openvpn
-Servicios: Telnet
+  
+_Comandos utilizados: nmap, telnet, ping, batcat, openvpn  
+Servicios: Telnet  
 Vulnerabilidades explotadas: credenciales por defecto_
