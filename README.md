@@ -9,7 +9,7 @@ ping -c 1 <IP de la máquina>
 y vemos si nos devuelve el ICMP Response.
 
 ## Resolución
-El primer paso, como siempre, es hacer un escaneo de puertos abiertos, versiones de los servicios que están corriendo y sistema operativo con nmap.
+El primer paso, como siempre, es hacer un escaneo de puertos abiertos, versiones de los servicios que están corriendo y sistema operativo con nmap. /n
 sudo nmap -sT -sV -O -T5 10.129.1.17 -o scan.txt
 sT: escaneo TCP básico
 sV: detección de versiones
