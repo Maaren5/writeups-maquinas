@@ -9,13 +9,13 @@ ping -c 1 <IP de la máquina>
 y vemos si nos devuelve el ICMP Response.
 
 ## Resolución
-El primer paso, como siempre, es hacer un escaneo de puertos abiertos, versiones de los servicios que están corriendo y sistema operativo con nmap.
-sudo nmap -sT -sV -O -T5 10.129.1.17 -o scan.txt
-sT: escaneo TCP básico
-sV: detección de versiones
-O: detección del SO
-T0 - T5: velocidad y agresividad del escaneo.
-
+El primer paso, como siempre, es hacer un escaneo de puertos abiertos, versiones de los servicios que están corriendo y sistema operativo con nmap.  
+sudo nmap -sT -sV -O -T5 10.129.1.17 -o scan.txt  
+sT: escaneo TCP básico  
+sV: detección de versiones  
+O: detección del SO  
+T0 - T5: velocidad y agresividad del escaneo.  
+  
 El resultado del escaneo nos devuelve lo siguiente (empleamos el comando batcat en lugar de cat para colorear el texto)
 
 <img width="714" height="393" alt="image" src="https://github.com/user-attachments/assets/e7c2f8b8-3503-43e9-bea4-86e27be6d908" />
