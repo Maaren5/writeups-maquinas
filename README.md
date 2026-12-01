@@ -19,7 +19,7 @@ T0 - T5: velocidad y agresividad del escaneo.
 El resultado del escaneo nos devuelve lo siguiente (empleamos el comando batcat en lugar de cat para colorear el texto)
 
 <img width="714" height="393" alt="image" src="https://github.com/user-attachments/assets/e7c2f8b8-3503-43e9-bea4-86e27be6d908" />
-
+  
 Vemos que es una máquina Linux con el puerto 23/tcp abierto y ejecutando el servicio Telnet. Telnet es un protocolo para conectarse y administrar equipos remotamente mediante línea de comandos. Esto de por sí ya es un indicador de inseguridad grave, ya que Telnet no encripta la información y puede transmitir datos y credenciales en texto plano. Telnet está obsoleto y se debería usar su sucesor, SSH (Secure Shell) en su lugar.
 
 
