@@ -8,7 +8,7 @@ Para comprobar que efectivamente estamos en la red, hacemos ping a la máquina.
 ping -c 1 <IP de la máquina>
 y vemos si nos devuelve el ICMP Response.
 
-##Resolución
+## Resolución
 El primer paso, como siempre, es hacer un escaneo de puertos abiertos, versiones de los servicios que están corriendo y sistema operativo con nmap.
 sudo nmap -sT -sV -O -T5 10.129.1.17 -o scan.txt
 sT: escaneo TCP básico
