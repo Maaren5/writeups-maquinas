@@ -23,6 +23,7 @@ Vemos que es una máquina Linux con el puerto 23/tcp abierto y ejecutando el ser
 
 
 Vamos a probar a conectarnos al servicio Telnet con el comando homónimo y vemos que nos salta un login.
+<img width="470" height="200" alt="image" src="https://github.com/user-attachments/assets/60e2c710-7dd7-4b0d-beaa-b4afd567f3af" />
 
 
 Podríamos probar con algunas credenciales por defecto típicas: user, admin, root…
