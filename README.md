@@ -2,7 +2,7 @@ Meow es una máquina Linux de nivel principiante de HackTheBox. A continuación 
 
 **Preparación**  
 Antes de nada, tenemos que conectarnos a la red de máquinas de HTB con openvpn.  
-sudo openvpn –config archivo.ovpn.  
+sudo openvpn –config <archivo.ovpn>
 
 Para comprobar que efectivamente estamos en la red, hacemos ping a la máquina.  
 ping -c 1 <IP de la máquina>  
